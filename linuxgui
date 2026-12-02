@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Launch the Linux Toolkit GUI.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+exec python3 -m linuxtoolkit "$@"
